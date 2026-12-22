@@ -1,291 +1,525 @@
-*{margin: 0;padding: 0;box-sizing: border-box;}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 html {
-scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-font-family: Arial, sans-serif;
-background: #fffaf0;
-color: #222;
-line-height: 1.6;
+    font-family: Arial, sans-serif;
+    background: #fffaf0;
+    color: #222;
+    line-height: 1.6;
 }
 
 /* HEADER */
 
 header {
-background: #f28c28;
-border-bottom: 4px solid #222;
-padding: 16px 6%;
+    background: #f28c28;
+    border-bottom: 4px solid #222;
+    padding: 16px 6%;
 }
 
 .navbar {
-max-width: 1150px;
-margin: auto;
+    max-width: 1150px;
+    margin: auto;
 
-display: flex;
-align-items: center;
-justify-content: space-between;
-
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .logo {
-color: white;
-font-size: 25px;
-font-weight: bold;
-letter-spacing: 1px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 .nav-links {
-display: flex;
-gap: 24px;
-list-style: none;
+    display: flex;
+    gap: 24px;
+    list-style: none;
 }
 
 .nav-links a {
-color: #222;
-text-decoration: none;
-font-size: 14px;
-font-weight: bold;
+    color: #222;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
 }
 
 .nav-links a:hover {
-color: white;
+    color: white;
 }
 
 /* HERO */
 
 .hero {
-max-width: 1150px;
-min-height: 520px;
+    max-width: 1150px;
+    min-height: 520px;
 
-margin: 35px auto;
-padding: 35px;
+    margin: 35px auto;
+    padding: 35px;
 
-display: flex;
-align-items: center;
-gap: 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
 
-background: #ffd84d;
-
+    background: #ffd84d;
 }
 
 .hero-image {
-width: 52%;
-height: 390px;
+    width: 52%;
+    height: 390px;
 
-object-fit: cover;
+    object-fit: cover;
 
-border: 4px solid #222;
-
+    border: 4px solid #222;
 }
 
 .hero-content {
-flex: 1;
+    flex: 1;
 }
 
 .small-title {
-font-size: 13px;
-font-weight: bold;
-letter-spacing: 2px;
-margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
 }
 
 .hero-content h1 {
-font-size: 52px;
-line-height: 1;
-margin-bottom: 20px;
+    font-size: 52px;
+    line-height: 1;
+    margin-bottom: 20px;
 }
 
 .hero-content p:not(.small-title) {
-max-width: 500px;
+    max-width: 500px;
 }
 
 .main-button {
-display: inline-block;
+    display: inline-block;
 
-margin-top: 22px;
-padding: 11px 20px;
+    margin-top: 22px;
+    padding: 11px 20px;
 
-background: #222;
-color: white;
+    background: #222;
+    color: white;
 
-text-decoration: none;
-font-weight: bold;
+    text-decoration: none;
+    font-weight: bold;
 
-border: 3px solid #222;
-
+    border: 3px solid #222;
 }
 
 .main-button:hover {
-background: white;
-color: #222;
+    background: white;
+    color: #222;
 }
 
 /* NORMAL SECTIONS */
 
 .content-section,
 .about-section {
-max-width: 1150px;
-margin: auto;
-padding: 75px 35px;
+    max-width: 1150px;
+    margin: auto;
+    padding: 75px 35px;
 }
 
 .section-heading {
-margin-bottom: 40px;
+    margin-bottom: 40px;
 }
 
 .section-heading p {
-color: #f28c28;
-font-size: 13px;
-font-weight: bold;
-letter-spacing: 2px;
+    color: #f28c28;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .section-heading h2 {
-color: #222;
-font-size: 36px;
-margin-top: 4px;
+    color: #222;
+    font-size: 36px;
+    margin-top: 4px;
 }
 
 /* ABOUT */
 
 .about-content {
-display: flex;
-align-items: center;
-gap: 45px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
 }
 
 .about-content img {
-width: 450px;
-height: 280px;
+    width: 450px;
+    height: 280px;
 
-object-fit: cover;
+    object-fit: cover;
 
-border: 4px solid #222;
-
+    border: 4px solid #222;
 }
 
 .about-content div {
-flex: 1;
+    flex: 1;
 }
 
 .about-content p {
-margin-bottom: 15px;
+    margin-bottom: 15px;
 }
 
 /* CHARACTERS */
 
 #characters {
-max-width: none;
-background: #fff0b8;
+    max-width: none;
+    background: #fff0b8;
 }
 
 .characters-list {
-max-width: 1080px;
-margin: auto;
+    max-width: 1080px;
+    margin: auto;
 }
 
 .character {
-display: flex;
-align-items: center;
-gap: 35px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
 
-padding: 30px 0;
+    padding: 30px 0;
 
-border-bottom: 3px solid #222;
-
+    border-bottom: 3px solid #222;
 }
 
 .character:nth-child(even) {
-flex-direction: row-reverse;
+    flex-direction: row-reverse;
 }
 
 .character img {
-width: 300px;
-height: 210px;
+    width: 300px;
+    height: 210px;
 
-flex-shrink: 0;
+    flex-shrink: 0;
 
-object-fit: cover;
+    object-fit: cover;
 
-border: 4px solid #222;
-
+    border: 4px solid #222;
 }
 
 .character > div {
-flex: 1;
+    flex: 1;
 }
 
 .character h3 {
-color: #222;
-font-size: 27px;
-margin-bottom: 8px;
+    color: #222;
+    font-size: 27px;
+    margin-bottom: 8px;
 }
 
 .character p {
-margin-bottom: 10px;
+    margin-bottom: 10px;
 }
 
 /* VILLAGES */
 
 #villages {
-max-width: none;
-background: #fffaf0;
+    max-width: none;
+    background: #fffaf0;
 }
 
 .village-section {
-max-width: 1150px;
-margin: auto;
+    max-width: 1150px;
+    margin: auto;
 }
 
 .village,
 .villages {
-max-width: 1050px;
+    max-width: 1050px;
 
-margin: auto;
-padding: 28px 0;
+    margin: auto;
+    padding: 28px 0;
 
-display: flex;
-align-items: center;
-gap: 35px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
 
-border-bottom: 3px solid #222;
-
+    border-bottom: 3px solid #222;
 }
 
 .village:nth-of-type(even),
 .villages:nth-of-type(even) {
-flex-direction: row-reverse;
+    flex-direction: row-reverse;
 }
 
 .village img,
 .villages img {
-width: 300px;
-height: 190px;
+    width: 300px;
+    height: 190px;
 
-flex-shrink: 0;
+    flex-shrink: 0;
 
-object-fit: cover;
+    object-fit: cover;
 
-border: 4px solid #222;
-
+    border: 4px solid #222;
 }
 
 .village div,
 .villages div {
-flex: 1;
+    flex: 1;
 }
 
 .village h3,
 .villages h3 {
-color: #222;
-font-size: 27px;
-margin-bottom: 2px;
+    color: #222;
+    font-size: 27px;
+    margin-bottom: 2px;
 }
 
 .village h4,
 .villages h4 {
-color: #f28c28;
-margin-bottom: 10px;
+    color: #f28c28;
+    margin-bottom: 10px;
+}
+
+/* KAGE */
+
+#kage {
+    max-width: none;
+    background: #f28c28;
+}
+
+#kage .section-heading p {
+    color: white;
+}
+
+#kage .section-heading h2 {
+    color: #222;
+}
+
+#kage .section-intro,
+#kage .sub-heading,
+.kage-person {
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-intro {
+    margin-bottom: 35px;
+    color: #222;
+}
+
+.sub-heading {
+    color: #222;
+    font-size: 25px;
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+.kage-person {
+    min-height: 185px;
+
+    margin-top: 18px;
+    padding: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    background: #fffaf0;
+    border: 4px solid #222;
+}
+
+.kage-person img {
+    width: 190px;
+    height: 165px;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+}
+
+.kage-person div {
+    flex: 1;
+}
+
+.kage-person h3 {
+    color: #222;
+    font-size: 23px;
+    margin-bottom: 3px;
+}
+
+.kage-person strong {
+    color: #222;
+}
+
+/* CLANS */
+
+#clans {
+    max-width: none;
+    background: #ffd84d;
+}
+
+.clans {
+    max-width: 1050px;
+
+    margin: auto;
+    padding: 20px 0;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    border-bottom: 3px solid #222;
+}
+
+.clans img {
+    width: 150px;
+    height: 110px;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+
+    border: 4px solid #222;
+}
+
+.clans div {
+    flex: 1;
+}
+
+.clans h3 {
+    color: #222;
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+
+    padding: 35px;
+
+    text-align: center;
+}
+
+footer p {
+    color: white;
+}
+
+footer a {
+    color: #f28c28;
+    text-decoration: none;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        margin: 20px;
+        flex-direction: column;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 350px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-content img {
+        width: 100%;
+    }
+
+    .character,
+    .character:nth-child(even),
+    .village,
+    .villages,
+    .village:nth-of-type(even),
+    .villages:nth-of-type(even) {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .character img,
+    .village img,
+    .villages img {
+        width: 100%;
+        height: 240px;
+    }
+
+    .kage-person {
+        align-items: flex-start;
+    }
+}
+
+/* PHONE */
+
+@media (max-width: 550px) {
+
+    .nav-links {
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        height: 270px;
+    }
+
+    .content-section,
+    .about-section {
+        padding: 55px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .character img,
+    .village img,
+    .villages img {
+        height: 210px;
+    }
+
+    .kage-person {
+        flex-direction: column;
+    }
+
+    .kage-person img {
+        width: 100%;
+        height: 210px;
+    }
+
+    .clans {
+        align-items: flex-start;
+    }
+
+    .clans img {
+        width: 120px;
+        height: 90px;
+    }
 }
