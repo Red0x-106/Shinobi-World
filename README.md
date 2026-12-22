@@ -6,6 +6,9 @@ i wanted to make a place where i could put some of the main characters, villages
 
 site link [shinobiworld.red0x.xyz](https://shinobiworld.red0x.xyz/)
 
+
+<img width="1365" height="677" alt="Screenshot 2026-12-22 162343" src="https://github.com/user-attachments/assets/8335503d-e79c-465f-a17b-3276328f49ef" />
+
 ## whats in it
 
 - main characters
@@ -15,6 +18,10 @@ site link [shinobiworld.red0x.xyz](https://shinobiworld.red0x.xyz/)
 - major clans
 - some basic info about them
 - images because just reading a wall of text would be boring
+<img width="1365" height="677" alt="Screenshot 2026-12-22 162406" src="https://github.com/user-attachments/assets/7661f00b-4aa0-461d-8744-5d277ace54d6" />
+
+<img width="1270" height="686" alt="Screenshot 2026-12-22 190428" src="https://github.com/user-attachments/assets/1a272d94-840d-4ad0-8173-07b198037757" />
+
 
 ## made with
 
